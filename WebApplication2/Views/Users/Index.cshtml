@@ -1,0 +1,17 @@
+﻿@using class1.Models
+@model List<User>
+
+
+<h2>All Users</h2>
+
+@if(!Model.Any())
+{
+    <h2> no users found </h2>
+}
+else
+{
+    @foreach(var user in Model)
+    {
+        <h2>Name :@user.Name</h2>
+    }
+}
